@@ -3999,6 +3999,7 @@ var Yr = {
   F(yi),
   F(bi),
   F(xi));
+// --- 5. Pincelada Pigments & Kubelka–Munk Recipe Search ---
 var Si = [
     { id: `titanium-white`, name: `Titanium White`, hex: `#F5F5F0` },
     { id: `ivory-black`, name: `Ivory Black`, hex: `#1C1B19` },
@@ -4157,6 +4158,7 @@ function Ui(e, t, n) {
     r.join(``)
   );
 }
+// --- Study SVG Assembly (outlines, color fills, numbers, grid guides, legend) ---
 function Wi({
   width: e,
   height: t,
@@ -4356,6 +4358,7 @@ function na() {
       ? `Canvas height: —`
       : `Canvas height: ${Math.round(t * (e.height / e.width) * 10) / 10} cm`;
 }
+// --- Main Study Render Pipeline ---
 function ra() {
   let e = X.img;
   if (!e) return;
@@ -4401,6 +4404,7 @@ function applyColorVisibility(highlightId = null) {
   }
 }
 var ia = Y(`tip`);
+// --- Interactive Recipe Tooltip & Palette Bar ---
 function aa(e, t) {
   let n = t.parts
       .map((e) => {
