@@ -1,5 +1,7 @@
 # Pincelada
 
+[![CI](https://github.com/ludotexe/pincelada/actions/workflows/ci.yml/badge.svg)](https://github.com/ludotexe/pincelada/actions/workflows/ci.yml)
+
 > *A photograph, reduced to a palette you can paint.*
 
 **Pincelada** is a 100% client-side web application that turns any photograph into a paint-by-numbers study with physical pigment mixing recipes.
